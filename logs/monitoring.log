@@ -1,0 +1,296 @@
+2026-12-03 13:12:30,331 | INFO | ============================================================
+2026-12-03 13:12:30,331 | INFO | Monitoring execution started.
+2026-12-03 13:12:30,332 | INFO | --- Model Monitoring Report ---
+2026-12-03 13:12:30,332 | INFO | Monitoring Date:
+2026-12-03 13:12:30,332 | INFO | 2026-12-03 13:12:30
+2026-12-03 13:12:30,333 | INFO | --- Dataset Integrity ---
+2026-12-03 13:12:30,369 | INFO | --- Missing Values by Column ---
+2026-12-03 13:12:30,431 | INFO | image_url    1
+dtype: int64
+2026-12-03 13:12:30,455 | INFO | Total missing values:
+2026-12-03 13:12:30,455 | INFO | 1
+2026-12-03 13:12:30,474 | INFO | Critical missing values:
+2026-12-03 13:12:30,475 | INFO | 0
+2026-12-03 13:12:30,477 | INFO | Noncritical missing values:
+2026-12-03 13:12:30,477 | INFO | 1
+2026-12-03 13:12:30,481 | INFO | Duplicate game IDs:
+2026-12-03 13:12:30,481 | INFO | 0
+2026-12-03 13:12:30,488 | INFO | Invalid records:
+2026-12-03 13:12:30,492 | INFO | 0
+2026-12-03 13:12:30,511 | INFO | Warning: Noncritical missing values detected.
+2026-12-03 13:12:30,566 | INFO | --- Dataset Size Monitoring ---
+2026-12-03 13:12:30,573 | INFO | Baseline dataset size:
+2026-12-03 13:12:30,574 | INFO | 4956
+2026-12-03 13:12:30,581 | INFO | Current dataset size:
+2026-12-03 13:12:30,581 | INFO | 4956
+2026-12-03 13:12:30,597 | INFO | Dataset size change: 0.00%
+2026-12-03 13:12:30,605 | INFO | --- Feature Drift Monitoring ---
+2026-12-03 13:12:30,606 | INFO | Feature: avg_time
+2026-12-03 13:12:30,606 | INFO | Baseline mean: 114.61
+2026-12-03 13:12:30,606 | INFO | Current mean: 114.61
+2026-12-03 13:12:30,607 | INFO | Relative change: 0.00%
+2026-12-03 13:12:30,608 | INFO | Feature: weight
+2026-12-03 13:12:30,608 | INFO | Baseline mean: 2.35
+2026-12-03 13:12:30,609 | INFO | Current mean: 2.35
+2026-12-03 13:12:30,609 | INFO | Relative change: 0.16%
+2026-12-03 13:12:30,610 | INFO | Feature: avg_rating
+2026-12-03 13:12:30,610 | INFO | Baseline mean: 6.97
+2026-12-03 13:12:30,610 | INFO | Current mean: 6.97
+2026-12-03 13:12:30,611 | INFO | Relative change: 0.06%
+2026-12-03 13:12:30,611 | INFO | --- Model Performance Monitoring ---
+2026-12-03 13:12:34,264 | INFO | Cleaned dataset size:
+2026-12-03 13:12:34,264 | INFO | 4956
+2026-12-03 13:12:34,271 | INFO | Data quality checks passed!
+2026-12-03 13:12:34,272 | INFO | --- Original Features ---
+2026-12-03 13:12:34,277 | INFO | avg_time  weight
+0       120  3.7543
+1        60  2.8210
+2       240  4.3678
+3       120  3.2456
+4       180  3.5518
+2026-12-03 13:12:34,465 | INFO | --- Robust Scaled Features ---
+2026-12-03 13:12:34,469 | INFO | avg_time    weight
+0  0.666667  1.273886
+1  0.000000  0.464328
+2  2.000000  1.806046
+3  0.666667  0.832632
+4  1.333333  1.098235
+2026-12-03 13:12:34,470 | INFO | --- Scaled Feature Medians ---
+2026-12-03 13:12:34,473 | INFO | avg_time    0.0
+weight      0.0
+dtype: float64
+2026-12-03 13:12:34,474 | INFO | --- Scaled Feature IQR ---
+2026-12-03 13:12:34,477 | INFO | avg_time    1.0
+weight      1.0
+dtype: float64
+2026-12-03 13:12:34,477 | INFO | Feature engineering completed successfully!
+2026-12-03 13:12:34,958 | INFO | Current Average Precision@5: 100.00%
+2026-12-03 13:12:34,959 | INFO | Minimum Acceptable Precision@5: 80.00%
+2026-12-03 13:12:34,977 | INFO | --- Maintenance Status ---
+2026-12-03 13:12:34,994 | INFO | Status: HEALTHY
+2026-12-03 13:12:35,003 | INFO | No maintenance required.
+2026-12-03 13:12:35,010 | INFO | Model monitoring completed successfully!
+2026-12-03 13:12:35,012 | INFO | Monitoring execution finished.
+2026-12-03 13:12:35,012 | INFO | ============================================================
+2026-12-03 13:17:27,057 | INFO | ============================================================
+2026-12-03 13:17:27,057 | INFO | Monitoring execution started.
+2026-12-03 13:17:27,058 | INFO | --- Model Monitoring Report ---
+2026-12-03 13:17:27,059 | INFO | Monitoring Date:
+2026-12-03 13:17:27,059 | INFO | 2026-12-03 13:17:27
+2026-12-03 13:17:27,059 | INFO | --- Dataset Integrity ---
+2026-12-03 13:17:27,072 | INFO | --- Missing Values by Column ---
+2026-12-03 13:17:27,090 | INFO | image_url    1
+dtype: int64
+2026-12-03 13:17:27,093 | INFO | Total missing values:
+2026-12-03 13:17:27,093 | INFO | 1
+2026-12-03 13:17:27,093 | INFO | Critical missing values:
+2026-12-03 13:17:27,093 | INFO | 0
+2026-12-03 13:17:27,100 | INFO | Noncritical missing values:
+2026-12-03 13:17:27,100 | INFO | 1
+2026-12-03 13:17:27,101 | INFO | Duplicate game IDs:
+2026-12-03 13:17:27,102 | INFO | 0
+2026-12-03 13:17:27,105 | INFO | Invalid records:
+2026-12-03 13:17:27,105 | INFO | 0
+2026-12-03 13:17:27,106 | INFO | Warning: Noncritical missing values detected.
+2026-12-03 13:17:27,106 | INFO | --- Dataset Size Monitoring ---
+2026-12-03 13:17:27,106 | INFO | Baseline dataset size:
+2026-12-03 13:17:27,106 | INFO | 4956
+2026-12-03 13:17:27,107 | INFO | Current dataset size:
+2026-12-03 13:17:27,107 | INFO | 4956
+2026-12-03 13:17:27,107 | INFO | Dataset size change: 0.00%
+2026-12-03 13:17:27,108 | INFO | --- Feature Drift Monitoring ---
+2026-12-03 13:17:27,109 | INFO | Feature: avg_time
+2026-12-03 13:17:27,110 | INFO | Baseline mean: 114.61
+2026-12-03 13:17:27,123 | INFO | Current mean: 114.61
+2026-12-03 13:17:27,124 | INFO | Relative change: 0.00%
+2026-12-03 13:17:27,125 | INFO | Feature: weight
+2026-12-03 13:17:27,125 | INFO | Baseline mean: 2.35
+2026-12-03 13:17:27,126 | INFO | Current mean: 2.35
+2026-12-03 13:17:27,126 | INFO | Relative change: 0.16%
+2026-12-03 13:17:27,127 | INFO | Feature: avg_rating
+2026-12-03 13:17:27,134 | INFO | Baseline mean: 6.97
+2026-12-03 13:17:27,136 | INFO | Current mean: 6.97
+2026-12-03 13:17:27,137 | INFO | Relative change: 0.06%
+2026-12-03 13:17:27,138 | INFO | --- Model Performance Monitoring ---
+2026-12-03 13:17:29,703 | INFO | Cleaned dataset size:
+2026-12-03 13:17:29,704 | INFO | 4956
+2026-12-03 13:17:29,713 | INFO | Data quality checks passed!
+2026-12-03 13:17:29,714 | INFO | --- Original Features ---
+2026-12-03 13:17:29,721 | INFO | avg_time  weight
+0       120  3.7543
+1        60  2.8210
+2       240  4.3678
+3       120  3.2456
+4       180  3.5518
+2026-12-03 13:17:29,816 | INFO | --- Robust Scaled Features ---
+2026-12-03 13:17:29,819 | INFO | avg_time    weight
+0  0.666667  1.273886
+1  0.000000  0.464328
+2  2.000000  1.806046
+3  0.666667  0.832632
+4  1.333333  1.098235
+2026-12-03 13:17:29,820 | INFO | --- Scaled Feature Medians ---
+2026-12-03 13:17:29,824 | INFO | avg_time    0.0
+weight      0.0
+dtype: float64
+2026-12-03 13:17:29,828 | INFO | --- Scaled Feature IQR ---
+2026-12-03 13:17:29,836 | INFO | avg_time    1.0
+weight      1.0
+dtype: float64
+2026-12-03 13:17:29,838 | INFO | Feature engineering completed successfully!
+2026-12-03 13:17:30,101 | INFO | Current Average Precision@5: 100.00%
+2026-12-03 13:17:30,102 | INFO | Minimum Acceptable Precision@5: 80.00%
+2026-12-03 13:17:30,102 | INFO | --- Maintenance Status ---
+2026-12-03 13:17:30,102 | INFO | Status: HEALTHY
+2026-12-03 13:17:30,102 | INFO | No maintenance required.
+2026-12-03 13:17:30,102 | INFO | Model monitoring completed successfully!
+2026-12-03 13:17:30,103 | INFO | Monitoring execution finished.
+2026-12-03 13:17:30,103 | INFO | ============================================================
+2026-12-11 10:47:52,228 | INFO | ============================================================
+2026-12-11 10:47:52,243 | INFO | Monitoring execution started.
+2026-12-11 10:47:52,244 | INFO | --- Model Monitoring Report ---
+2026-12-11 10:47:52,245 | INFO | Monitoring Date:
+2026-12-11 10:47:52,245 | INFO | 2026-12-11 10:47:52
+2026-12-11 10:47:52,245 | INFO | --- Dataset Integrity ---
+2026-12-11 10:47:52,251 | INFO | --- Missing Values by Column ---
+2026-12-11 10:47:52,260 | INFO | image_url    1
+dtype: int64
+2026-12-11 10:47:52,271 | INFO | Total missing values:
+2026-12-11 10:47:52,271 | INFO | 1
+2026-12-11 10:47:52,271 | INFO | Critical missing values:
+2026-12-11 10:47:52,271 | INFO | 0
+2026-12-11 10:47:52,271 | INFO | Noncritical missing values:
+2026-12-11 10:47:52,272 | INFO | 1
+2026-12-11 10:47:52,272 | INFO | Duplicate game IDs:
+2026-12-11 10:47:52,272 | INFO | 0
+2026-12-11 10:47:52,272 | INFO | Invalid records:
+2026-12-11 10:47:52,272 | INFO | 0
+2026-12-11 10:47:52,272 | INFO | Warning: Noncritical missing values detected.
+2026-12-11 10:47:52,273 | INFO | --- Dataset Size Monitoring ---
+2026-12-11 10:47:52,273 | INFO | Baseline dataset size:
+2026-12-11 10:47:52,273 | INFO | 4956
+2026-12-11 10:47:52,273 | INFO | Current dataset size:
+2026-12-11 10:47:52,273 | INFO | 4956
+2026-12-11 10:47:52,273 | INFO | Dataset size change: 0.00%
+2026-12-11 10:47:52,274 | INFO | --- Feature Drift Monitoring ---
+2026-12-11 10:47:52,274 | INFO | Feature: avg_time
+2026-12-11 10:47:52,275 | INFO | Baseline mean: 114.61
+2026-12-11 10:47:52,276 | INFO | Current mean: 114.61
+2026-12-11 10:47:52,277 | INFO | Relative change: 0.00%
+2026-12-11 10:47:52,277 | INFO | Feature: weight
+2026-12-11 10:47:52,278 | INFO | Baseline mean: 2.35
+2026-12-11 10:47:52,278 | INFO | Current mean: 2.35
+2026-12-11 10:47:52,278 | INFO | Relative change: 0.16%
+2026-12-11 10:47:52,279 | INFO | Feature: avg_rating
+2026-12-11 10:47:52,279 | INFO | Baseline mean: 6.97
+2026-12-11 10:47:52,279 | INFO | Current mean: 6.97
+2026-12-11 10:47:52,279 | INFO | Relative change: 0.06%
+2026-12-11 10:47:52,280 | INFO | --- Model Performance Monitoring ---
+2026-12-11 10:47:54,488 | INFO | Cleaned dataset size:
+2026-12-11 10:47:54,488 | INFO | 4956
+2026-12-11 10:47:54,490 | INFO | Data quality checks passed!
+2026-12-11 10:47:54,490 | INFO | --- Original Features ---
+2026-12-11 10:47:54,494 | INFO | avg_time  weight
+0       120  3.7543
+1        60  2.8210
+2       240  4.3678
+3       120  3.2456
+4       180  3.5518
+2026-12-11 10:47:54,540 | INFO | --- Robust Scaled Features ---
+2026-12-11 10:47:54,542 | INFO | avg_time    weight
+0  0.666667  1.273886
+1  0.000000  0.464328
+2  2.000000  1.806046
+3  0.666667  0.832632
+4  1.333333  1.098235
+2026-12-11 10:47:54,542 | INFO | --- Scaled Feature Medians ---
+2026-12-11 10:47:54,543 | INFO | avg_time    0.0
+weight      0.0
+dtype: float64
+2026-12-11 10:47:54,544 | INFO | --- Scaled Feature IQR ---
+2026-12-11 10:47:54,549 | INFO | avg_time    1.0
+weight      1.0
+dtype: float64
+2026-12-11 10:47:54,549 | INFO | Feature engineering completed successfully!
+2026-12-11 10:47:54,702 | INFO | Current Average Precision@5: 100.00%
+2026-12-11 10:47:54,702 | INFO | Minimum Acceptable Precision@5: 80.00%
+2026-12-11 10:47:54,702 | INFO | --- Maintenance Status ---
+2026-12-11 10:47:54,702 | INFO | Status: HEALTHY
+2026-12-11 10:47:54,702 | INFO | No maintenance required.
+2026-12-11 10:47:54,703 | INFO | Model monitoring completed successfully!
+2026-12-11 10:47:54,703 | INFO | Monitoring execution finished.
+2026-12-11 10:47:54,703 | INFO | ============================================================
+2026-12-11 11:56:11,192 | INFO | ============================================================
+2026-12-11 11:56:11,193 | INFO | Monitoring execution started.
+2026-12-11 11:56:11,193 | INFO | --- Model Monitoring Report ---
+2026-12-11 11:56:11,194 | INFO | Monitoring Date:
+2026-12-11 11:56:11,194 | INFO | 2026-12-11 11:56:11
+2026-12-11 11:56:11,194 | INFO | --- Dataset Integrity ---
+2026-12-11 11:56:11,201 | INFO | --- Missing Values by Column ---
+2026-12-11 11:56:11,209 | INFO | image_url    1
+dtype: int64
+2026-12-11 11:56:11,218 | INFO | Total missing values:
+2026-12-11 11:56:11,219 | INFO | 1
+2026-12-11 11:56:11,219 | INFO | Critical missing values:
+2026-12-11 11:56:11,219 | INFO | 0
+2026-12-11 11:56:11,219 | INFO | Noncritical missing values:
+2026-12-11 11:56:11,219 | INFO | 1
+2026-12-11 11:56:11,219 | INFO | Duplicate game IDs:
+2026-12-11 11:56:11,219 | INFO | 0
+2026-12-11 11:56:11,219 | INFO | Invalid records:
+2026-12-11 11:56:11,220 | INFO | 0
+2026-12-11 11:56:11,220 | INFO | Warning: Noncritical missing values detected.
+2026-12-11 11:56:11,220 | INFO | --- Dataset Size Monitoring ---
+2026-12-11 11:56:11,220 | INFO | Baseline dataset size:
+2026-12-11 11:56:11,220 | INFO | 4956
+2026-12-11 11:56:11,221 | INFO | Current dataset size:
+2026-12-11 11:56:11,221 | INFO | 4956
+2026-12-11 11:56:11,221 | INFO | Dataset size change: 0.00%
+2026-12-11 11:56:11,221 | INFO | --- Feature Drift Monitoring ---
+2026-12-11 11:56:11,222 | INFO | Feature: avg_time
+2026-12-11 11:56:11,222 | INFO | Baseline mean: 114.61
+2026-12-11 11:56:11,223 | INFO | Current mean: 114.61
+2026-12-11 11:56:11,223 | INFO | Relative change: 0.00%
+2026-12-11 11:56:11,223 | INFO | Feature: weight
+2026-12-11 11:56:11,224 | INFO | Baseline mean: 2.35
+2026-12-11 11:56:11,224 | INFO | Current mean: 2.35
+2026-12-11 11:56:11,224 | INFO | Relative change: 0.16%
+2026-12-11 11:56:11,225 | INFO | Feature: avg_rating
+2026-12-11 11:56:11,225 | INFO | Baseline mean: 6.97
+2026-12-11 11:56:11,225 | INFO | Current mean: 6.97
+2026-12-11 11:56:11,225 | INFO | Relative change: 0.06%
+2026-12-11 11:56:11,226 | INFO | --- Model Performance Monitoring ---
+2026-12-11 11:56:12,929 | INFO | Cleaned dataset size:
+2026-12-11 11:56:12,929 | INFO | 4956
+2026-12-11 11:56:12,931 | INFO | Data quality checks passed!
+2026-12-11 11:56:12,932 | INFO | --- Original Features ---
+2026-12-11 11:56:12,935 | INFO | avg_time  weight
+0       120  3.7543
+1        60  2.8210
+2       240  4.3678
+3       120  3.2456
+4       180  3.5518
+2026-12-11 11:56:12,985 | INFO | --- Robust Scaled Features ---
+2026-12-11 11:56:12,987 | INFO | avg_time    weight
+0  0.666667  1.273886
+1  0.000000  0.464328
+2  2.000000  1.806046
+3  0.666667  0.832632
+4  1.333333  1.098235
+2026-12-11 11:56:12,987 | INFO | --- Scaled Feature Medians ---
+2026-12-11 11:56:12,988 | INFO | avg_time    0.0
+weight      0.0
+dtype: float64
+2026-12-11 11:56:12,988 | INFO | --- Scaled Feature IQR ---
+2026-12-11 11:56:12,990 | INFO | avg_time    1.0
+weight      1.0
+dtype: float64
+2026-12-11 11:56:12,991 | INFO | Feature engineering completed successfully!
+2026-12-11 11:56:13,132 | INFO | Current Average Precision@5: 100.00%
+2026-12-11 11:56:13,132 | INFO | Minimum Acceptable Precision@5: 80.00%
+2026-12-11 11:56:13,132 | INFO | --- Maintenance Status ---
+2026-12-11 11:56:13,133 | INFO | Status: HEALTHY
+2026-12-11 11:56:13,133 | INFO | No maintenance required.
+2026-12-11 11:56:13,133 | INFO | Model monitoring completed successfully!
+2026-12-11 11:56:13,133 | INFO | Monitoring execution finished.
+2026-12-11 11:56:13,133 | INFO | ============================================================

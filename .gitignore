@@ -1,0 +1,25 @@
+# Python virtual environments
+.venv/
+venv/
+.venv_repro_check/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and sensitive information
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
